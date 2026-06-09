@@ -1,0 +1,14 @@
+.mtf-notif-box {
+    spacing: 3px;
+    margin-right: 6px;
+}
+
+.mtf-notif-icon {
+    /* slight breathing room between stacked app icons */
+    margin: 0 1px;
+}
+
+.mtf-notif-count {
+    font-weight: bold;
+    padding: 0 2px;
+}

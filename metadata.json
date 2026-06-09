@@ -1,0 +1,9 @@
+{
+  "uuid": "multi-time-format@rohitnirban.com",
+  "name": "Multi Time Format",
+  "description": "Override the top bar clock with 10+ time formats, all showing seconds. Pick a preset or write your own custom format.",
+  "shell-version": ["47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.multi-time-format",
+  "url": "https://github.com/rohitnirban/multi-time-format",
+  "version": 2
+}

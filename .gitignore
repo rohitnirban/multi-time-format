@@ -1,0 +1,10 @@
+# Compiled GSettings schema (build artifact)
+schemas/gschemas.compiled
+
+# Packaged extension bundles
+*.shell-extension.zip
+*.zip
+
+# Editor / OS cruft
+*~
+.DS_Store

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.multi-time-format"
+          path="/org/gnome/shell/extensions/multi-time-format/">
+    <key name="preset" type="s">
+      <default>'24h'</default>
+      <summary>Selected format preset</summary>
+      <description>The id of the chosen preset, or 'custom' to use custom-format.</description>
+    </key>
+    <key name="custom-format" type="s">
+      <default>'%H:%M:%S'</default>
+      <summary>Custom strftime-style format string</summary>
+      <description>Used when preset is set to 'custom'. Accepts GLib.DateTime format codes.</description>
+    </key>
+  </schema>
+</schemalist>
